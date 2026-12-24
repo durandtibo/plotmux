@@ -5,6 +5,7 @@ from typing import Any, cast
 
 import pytest
 
+from plotmux.backends.bokeh.style import LEGEND_LOCATIONS
 from plotmux.scene import AxesScene, LegendStyle
 from plotmux.testing.fixtures import bokeh_available
 from plotmux.utils.imports import is_bokeh_available
@@ -14,7 +15,6 @@ if is_bokeh_available():
     from bokeh.plotting import figure
 
     from plotmux.backends.bokeh.style import (
-        LEGEND_LOCATIONS,
         MARKERS,
         _apply_legend,
         apply_style,
